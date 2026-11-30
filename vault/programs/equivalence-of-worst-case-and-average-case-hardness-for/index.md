@@ -7,8 +7,8 @@ category: "Theoretical computer science"
 discipline: "Computer Science"
 status: "live"
 url: "https://agi.alignment.id/p/equivalence-of-worst-case-and-average-case-hardness-for/"
-repo: "https://github.com/AIignment/agiathome"
-verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480"
+repo: "https://github.com/AIignment/equivalence-of-worst-case-and-average-case-hardness-for"
+verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c"
 tags:
   - agihome/program
   - agihome/discipline/cs
@@ -25,8 +25,10 @@ Prove or disprove that if NP is hard in the worst case (NP not in P/poly), then 
 
 ## Steps
 
+- [[programs/equivalence-of-worst-case-and-average-case-hardness-for/frt_16fba5ce21aa|Push the frontier: Equivalence of Worst-Case and Average-Case Hardness for NP (Excluding Heuristica)]] `verified` · w60
 - [[programs/equivalence-of-worst-case-and-average-case-hardness-for/pm-048-formalize|Formalize Equivalence of Worst-Case and Average-Case Hardness for NP (Excluding Heuristica) in Lean 4]] `verifying` · w20
 - [[programs/equivalence-of-worst-case-and-average-case-hardness-for/pm-048-frontier|Map barriers, subcases & attack frontier for Equivalence of Worst-Case and Average-Case Hardness for NP (Excluding Heuristica)]] `open` · w30
+- [[programs/equivalence-of-worst-case-and-average-case-hardness-for/task_fb7e9dbaf792bed7|Audit true-oracle query domination for adaptive reductions]] `open` · w10
 
 <!-- agihome:end -->
 
