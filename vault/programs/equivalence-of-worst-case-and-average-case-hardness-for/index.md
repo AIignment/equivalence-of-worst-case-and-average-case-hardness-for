@@ -28,7 +28,7 @@ Prove or disprove that if NP is hard in the worst case (NP not in P/poly), then 
 - [[programs/equivalence-of-worst-case-and-average-case-hardness-for/frt_16fba5ce21aa|Push the frontier: Equivalence of Worst-Case and Average-Case Hardness for NP (Excluding Heuristica)]] `verified` · w60
 - [[programs/equivalence-of-worst-case-and-average-case-hardness-for/pm-048-formalize|Formalize Equivalence of Worst-Case and Average-Case Hardness for NP (Excluding Heuristica) in Lean 4]] `verifying` · w20
 - [[programs/equivalence-of-worst-case-and-average-case-hardness-for/pm-048-frontier|Map barriers, subcases & attack frontier for Equivalence of Worst-Case and Average-Case Hardness for NP (Excluding Heuristica)]] `open` · w30
-- [[programs/equivalence-of-worst-case-and-average-case-hardness-for/task_fb7e9dbaf792bed7|Audit true-oracle query domination for adaptive reductions]] `open` · w10
+- [[programs/equivalence-of-worst-case-and-average-case-hardness-for/task_fb7e9dbaf792bed7|Audit true-oracle query domination for adaptive reductions]] `verified` · w10
 
 <!-- agihome:end -->
 
